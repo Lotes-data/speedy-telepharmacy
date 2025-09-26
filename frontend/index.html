@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Telepharmacy App</title>
+  <!-- Link to external CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Welcome to Speedy TelePharmacy</h1>
+  <p>Fill out your request details below:</p>
+  
+  <!-- Simple HTML form -->
+  <label for="userName">Name:</label>
+  <input type="text" id="userName" placeholder="Enter your name" />
+
+  <br /><br />
+
+  <label for="symptomInput">Minor Ailment:</label>
+  <input type="text" id="symptomInput" placeholder="e.g. Cough" />
+
+  <br /><br />
+
+  <label for="prescriptionCheck">Do you already have a prescription?</label>
+  <input type="checkbox" id="prescriptionCheck" />
+
+  <br /><br />
+
+  <button id="addServiceBtn">Add Health Service</button>
+  <p>Selected Services:</p>
+  <!-- This will show the added services from an array -->
+  <ul id="servicesList"></ul>
+
+  <br />
+
+  <label for="servicesDropdown">Choose a Health Service:</label>
+  <select id="servicesDropdown">
+    <option value="Flu Shot">Flu Shot</option>
+    <option value="Blood Pressure Check">Blood Pressure Check</option>
+    <option value="Vitamin Consultation">Vitamin Consultation</option>
+    <option value="Allergy Relief Medication">Allergy Relief Medication</option>
+  </select>
+
+  <br /><br />
+
+  <button id="requestBtn">Request Telepharmacy Service</button>
+
+  <hr />
+
+  <div id="summarySection">
+    <h2>Request Summary</h2>
+    <p id="requestInfo"></p>
+  </div>
+
+  <!-- Link to external JS -->
+  <script src="script.js"></script>
+</body>
+</html>
